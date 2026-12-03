@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Applicant Profile</title><link rel="stylesheet" href="options.css"></head>
+<body><main><header><span>LOCAL PROFILE</span><h1>Approved applicant information</h1><p>Only facts saved here may be filled automatically. Review everything before using the extension.</p></header>
+<form id="profileForm">
+  <section><h2>Personal details</h2><div class="grid"><label>First name<input name="firstName"></label><label>Last name<input name="lastName"></label><label>Email<input name="email" type="email"></label><label>Phone<input name="phone"></label><label>Location<input name="location"></label><label>Salary expectation<input name="salaryExpectation"></label><label>Start availability<input name="startAvailability"></label></div><div class="checks"><label><input name="australianCitizen" type="checkbox"> Australian citizen</label><label><input name="driversLicence" type="checkbox"> Driver's licence</label><label><input name="baselineClearance" type="checkbox"> Active Baseline clearance</label></div></section>
+  <section><h2>Skills</h2><p>One skill per line.</p><textarea name="skills" rows="8"></textarea></section>
+  <section><h2>Approved evidence</h2><p>One factual example per paragraph. The cover-letter prototype selects from these.</p><textarea name="evidence" rows="10"></textarea></section>
+  <div class="actions"><button type="submit">Save approved profile</button><span id="saved"></span></div>
+</form></main><script src="options.js"></script></body></html>

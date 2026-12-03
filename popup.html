@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quick Apply Assistant</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header><span class="eyebrow">LOCAL PROTOTYPE</span><h1>Quick Apply Assistant</h1><p>Review first. Fill approved answers. Never submit automatically.</p></header>
+  <main>
+    <section id="empty" class="card"><p>Open a SEEK or Indeed listing. The assistant will read all visible text on the current page, then analyse the role.</p><button id="analyse" class="primary">Read and analyse this page</button><button id="profile" class="secondary">Edit applicant profile</button></section>
+    <section id="results" hidden>
+      <div class="card"><div class="row"><span id="platform" class="pill"></span><span id="support" class="pill"></span></div><h2 id="jobTitle"></h2><p id="company"></p><p id="reason" class="muted"></p></div>
+      <div class="card"><div class="score-row"><div><span class="eyebrow">MATCH</span><h2 id="matchLabel"></h2></div><strong id="score"></strong></div><div id="skills" class="tags"></div><ul id="warnings"></ul></div>
+      <div class="card"><div class="section-title"><h2>Application answers</h2><span id="answerCount" class="muted"></span></div><div id="questions"></div></div>
+      <div class="card"><div class="section-title"><h2>Tailored cover letter</h2><button id="copyLetter" class="link">Copy</button></div><div id="tailoringSignals" class="tailoring"></div><button id="improveAi" class="ai-button">Improve with AI</button><p id="aiStatus" class="muted"></p><textarea id="coverLetter" rows="16"></textarea></div>
+      <div class="approval card"><label><input id="confirm" type="checkbox"> I reviewed these exact answers and documents.</label><button id="fill" class="primary" disabled>Fill approved fields</button><p id="fillResult" class="muted"></p><p class="stop">The extension will not click the final Submit button.</p></div>
+    </section>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

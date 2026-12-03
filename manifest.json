@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Apply Assistant Prototype",
+  "version": "0.4.2",
+  "description": "Reviews and prepares supported SEEK and Indeed applications without submitting them.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": [
+    "https://seek.com.au/*",
+    "https://*.seek.com.au/*",
+    "https://indeed.com/*",
+    "https://*.indeed.com/*",
+    "http://127.0.0.1/*",
+    "http://localhost/*"
+  ],
+  "action": {
+    "default_title": "Quick Apply Assistant",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://seek.com.au/*",
+        "https://*.seek.com.au/*",
+        "https://indeed.com/*",
+        "https://*.indeed.com/*"
+      ],
+      "js": ["shared/core.js", "adapters/seek.js", "adapters/indeed.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
